@@ -1,0 +1,27 @@
+{
+  "name": "@blackjackmath/basic-strategy-engine",
+  "version": "1.0.0",
+  "description": "Zero-dependency combinatorial Basic Strategy decision tree engine and EV error evaluator for finite multi-deck Blackjack",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node test/engine.test.js"
+  },
+  "keywords": [
+    "blackjack",
+    "basic-strategy",
+    "game-theory",
+    "probability",
+    "expected-value",
+    "combinatorics",
+    "applied-probability-institute"
+  ],
+  "author": "BlackjackMath Research Group <contact@blackjackmath.org>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blackjackmath-research/basic-strategy-engine.git"
+  }
+}
