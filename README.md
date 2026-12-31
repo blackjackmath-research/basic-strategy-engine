@@ -46,17 +46,17 @@ const audit = computeTableHouseEdge({
   dealerHitsSoft17: true,       // H17 (+0.22%)
   blackjackPayout: 1.2,        // 6:5 (+1.39%)
   doubleAfterSplit: false       // NDAS (+0.14%)
-});
+});                             // Late surrender is on by default (-0.08%)
 
 console.log(`House Edge: ${audit.houseEdgePercent}%`);
-// Output: House Edge: 2.18%
+// Output: House Edge: 2.1%
 ```
 
 ---
 
 ## 📚 Mathematical Formulation
 
-The baseline house advantage for a standard 6-deck shoe with S17, DAS, and Late Surrender is anchored at $0.43\%$. The total house edge under arbitrary casino rule sets is modeled as:
+The baseline house advantage for a standard 6-deck shoe with S17 and DAS, without surrender, is anchored at $0.43\%$. The total house edge under arbitrary casino rule sets is modeled as:
 
 $$\text{House Edge} = \text{Base}_{0.43\%} + \sum_{i} \Delta r_i$$
 

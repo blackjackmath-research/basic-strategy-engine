@@ -148,7 +148,7 @@ export function computeTableHouseEdge(
   const dRsa = r.resplitAces ? -0.07 : 0.0;
   const dPeek = r.dealerPeek ? 0.0 : 0.11;
 
-  const baseAnchor = 0.43; // 6D, S17, DAS, LS baseline
+  const baseAnchor = 0.43; // 6D, S17, DAS baseline without surrender
   let totalEdge = baseAnchor + dDeck + dS17 + dPayout + dDas + dDouble + dSurr + dRsa + dPeek;
   if (totalEdge < 0.01) totalEdge = 0.01;
 

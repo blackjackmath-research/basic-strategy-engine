@@ -45,7 +45,8 @@ assert.strictEqual(penalty2.estimatedPenaltyUnits, 0.0);
 
 // Test 5: Combinatorial Table House Edge Audit
 const auditBase = computeTableHouseEdge();
-assert.strictEqual(auditBase.houseEdgePercent, 0.43, 'Baseline 6D S17 DAS LS must yield ~0.43% edge');
+assert.strictEqual(auditBase.houseEdgePercent, 0.35, 'Default 6D S17 DAS LS must yield 0.35% edge');
+assert.strictEqual(computeTableHouseEdge({ lateSurrender: false }).houseEdgePercent, 0.43, '6D S17 DAS without surrender must yield 0.43% edge');
 
 const audit65 = computeTableHouseEdge({ blackjackPayout: 1.2 });
 assert.strictEqual(audit65.houseEdgePercent > 1.7, true, '6:5 payout must degrade house edge by +1.39%');
