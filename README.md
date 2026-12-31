@@ -20,7 +20,7 @@ Zero-dependency TypeScript/JavaScript library implementing Baldwin, Cantey, Herb
 ## 🚀 Installation & Usage
 
 ```bash
-npm install @blackjackmath/basic-strategy-engine
+npm install github:blackjackmath-research/basic-strategy-engine
 ```
 
 ```typescript
